@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400..700&family=Saira:wdth,wght@50..125,300..700&family=Saira+Stencil+One&display=swap">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="estilo.css?v=6">
+<link rel="stylesheet" href="estilo.css?v=7">
 <script>try{const t=localStorage.getItem('giles-version');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
 </head>
 <body data-tab="convite">
@@ -64,11 +64,14 @@
 <p class="ir"><a href="#callado">Lo que no se anuncia</a><a href="#vueltas">Cuatro vueltas para hacer</a><a href="#economia">Qué deja el que viene</a></p>
 </div></section>
 <section class="cap" id="calendario" data-tab="calendario" hidden><div class="blk"><h2>Calendario: ¿qué día es el convite?</h2>
-<p>Un martes de invierno y un domingo de enero son dos lugares distintos, aunque la plaza sea la misma. Elegí el día, o los días, y el momento. Abajo queda lo que se puede hacer; en el mapa, dónde.</p>
+<p>Un martes de invierno y un domingo de enero son dos lugares distintos, aunque la plaza sea la misma. Mové los aros hasta el día, el mes y el momento, tocando un tarugo o arrastrándolos. Abajo queda lo que se puede hacer; en el mapa, dónde.</p>
 <div id="rapidos" role="group" aria-label="Fechas rápidas"></div>
-<div class="anio ui" id="anio" role="group" aria-label="Mes y estación"></div>
-<div class="cual"><div class="alma"><div><div class="cb"><h3 id="mesN" aria-live="polite"></h3><div><button type="button" id="mAnt" aria-label="Mes anterior">‹</button><button type="button" id="mSig" aria-label="Mes siguiente">›</button></div></div>
-<div class="sem" aria-hidden="true"><span>lun</span><span>mar</span><span>mié</span><span>jue</span><span>vie</span><span>sáb</span><span>dom</span></div><div class="dias" id="dias" role="group" aria-label="Días del mes"></div><p id="pista" aria-live="polite"></p></div>
+<div class="cual"><div class="alma"><div class="escena" id="escena"><div class="cuelga" id="cuelga"><div class="chapa" id="chapa">
+<div class="cab3"><div><b id="mesN" aria-live="polite"></b><small>San Andrés de Giles, su convite</small></div><i aria-hidden="true"></i></div>
+<div class="fila f7" id="semP" role="group" aria-label="Día de la semana"></div><div class="fila f7" id="dias" role="group" aria-label="Días del mes"></div>
+<div class="fila f7" id="mesP" role="group" aria-label="Mes, con el color de su estación, y año"></div>
+<div class="piso"><div class="fila" id="momP" role="group" aria-label="Momento del día"></div></div>
+<div class="ar no" id="ar-sem" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div><div class="ar no" id="ar-mes" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div><div class="ar no" id="ar-an" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div><div class="ar no" id="ar-mom" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div><div class="ar no" id="ar-fin" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div><div class="ar no" id="ar-dia" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div></div></div></div><p id="pista" aria-live="polite"></p>
 <ul class="agenda" id="agenda" aria-label="Feriados y fiestas del mes"></ul></div></div>
 <div class="jor" id="jor"><div id="tramo" class="ui" role="group" aria-label="Días elegidos"></div>
 <div class="ti"><div><h3 class="dt" id="diaT" aria-live="polite"></h3><p id="diaS"></p></div><button type="button" id="todoD" data-mo="">Todo el día</button></div>
@@ -164,7 +167,7 @@
 </div>
 <script>{const b=document.getElementById('version'),r=document.documentElement,m=matchMedia('(prefers-color-scheme:dark)'),osc=()=>r.dataset.theme?r.dataset.theme==='dark':m.matches,di=()=>{b.lastElementChild.textContent=osc()?'Versión clara':'Versión oscura'};b.onclick=()=>{const t=osc()?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('giles-version',t)}catch{}};m.addEventListener('change',di);new MutationObserver(di).observe(r,{attributes:true,attributeFilter:['data-theme']});addEventListener('storage',e=>{if(e.key==='giles-version'&&(e.newValue==='dark'||e.newValue==='light'))r.dataset.theme=e.newValue});di()}</script>
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 <script src="firma.js" defer></script>
 </body>
 </html>

@@ -33,3 +33,5 @@ Cultural de Giles. Dibujo de la mesa, logo e íconos: propios.
 ## Portada
 
 Montaje de 2026. Fotos reales: mujeres en la plaza, años treinta (Digesto Gilense); peones de Baradero, 1883 (AGN, dominio público); plaza San Martín (archivo J. P. Addesso). Las personas de hoy fueron generadas con IA. `img/plaza-sepia.webp` es el fondo; `img/gente-tinta.webp` es la máscara para la versión clara y `img/gente-luz.webp`, para la oscura.
+
+El calendario es un tablero en CSS 3D, sin bibliotecas: los tarugos son botones y los aros se mueven con la elección o arrastrándolos. Respeta «reducir movimiento» y se maneja con teclado.
