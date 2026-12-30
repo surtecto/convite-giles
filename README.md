@@ -29,3 +29,7 @@ Los `raro` nuevos se suman además a un grupo de `GRR`, en `app.js`.
 Relevamiento del 30/12/2026. El detalle está en la pestaña Fuentes. Datos de OpenStreetMap © sus colaboradores (ODbL).
 Fotos de estaciones: Wikimedia Commons, con autor y licencia en cada epígrafe. Fotos patrimoniales: Registro del Patrimonio
 Cultural de Giles. Dibujo de la mesa, logo e íconos: propios.
+
+## Portada
+
+Montaje de 2026. Fotos reales: mujeres en la plaza, años treinta (Digesto Gilense); peones de Baradero, 1883 (AGN, dominio público); plaza San Martín (archivo J. P. Addesso). Las personas de hoy fueron generadas con IA. `img/gente-tinta.webp` es la máscara para la versión clara y `img/gente-luz.webp`, para la oscura.
