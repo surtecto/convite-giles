@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400..700&family=Saira:wdth,wght@50..125,300..700&family=Saira+Stencil+One&display=swap">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v=2">
 <script>try{const t=localStorage.getItem('giles-version');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
 </head>
 <body data-tab="convite">
@@ -38,7 +38,7 @@
   <span class="pb-plan"><a href="https://surtecto.github.io/linea-historica-giles/">Su proceso</a><a href="https://surtecto.github.io/geosuelo-giles/">Su geosuelo</a><a href="https://surtecto.github.io/WEB-Plan-SAG-V3/#pueblos">Pueblos</a><a href="https://surtecto.github.io/WEB-Plan-SAG-V3/#participacion">Participar</a></span>
   <button class="pb-ver" id="version" type="button"><i aria-hidden="true"></i><span>Versión oscura</span></button>
 </div></nav>
-<nav class="tabs ui" id="tabs" aria-label="Partes de la web"><a href="#convite" data-ir="convite">El convite</a><a href="#mapa-tab" data-ir="mapa">Mapa</a><i aria-hidden="true"></i><a href="#comer" data-ir="comer">Comer</a><a href="#dormir" data-ir="dormir">Dormir</a><a href="#andar" data-ir="andar">Andar</a><a href="#fiestas" data-ir="fiestas">Fiestas</a><i aria-hidden="true"></i><a href="#memoria" data-ir="memoria">Memoria</a><a href="#cultura" data-ir="cultura">Cultura y fe</a><a href="#oficios" data-ir="oficios">Oficios</a><a href="#callado" data-ir="callado">Lo que no se anuncia</a><i aria-hidden="true"></i><a href="#vueltas" data-ir="vueltas">Pueblos y vueltas</a><a href="#economia" data-ir="economia">Economía</a><a href="#fuentes" data-ir="fuentes">Fuentes</a></nav>
+<nav class="tabs ui" id="tabs" aria-label="Partes de la web"><a href="#convite" data-ir="convite">El convite</a><a href="#calendario" data-ir="calendario">Calendario</a><a href="#mapa-tab" data-ir="mapa">Mapa</a><i aria-hidden="true"></i><a href="#comer" data-ir="comer">Comer</a><a href="#dormir" data-ir="dormir">Dormir</a><a href="#andar" data-ir="andar">Andar</a><a href="#fiestas" data-ir="fiestas">Fiestas</a><i aria-hidden="true"></i><a href="#memoria" data-ir="memoria">Memoria</a><a href="#cultura" data-ir="cultura">Cultura y fe</a><a href="#oficios" data-ir="oficios">Oficios</a><a href="#callado" data-ir="callado">Lo que no se anuncia</a><i aria-hidden="true"></i><a href="#vueltas" data-ir="vueltas">Pueblos y vueltas</a><a href="#economia" data-ir="economia">Economía</a><a href="#fuentes" data-ir="fuentes">Fuentes</a></nav>
 <div class="lamina">
 <main class="texto">
 <section class="convite" id="convite" data-tab="convite">
@@ -50,6 +50,7 @@
 <p>Convite es una palabra de por acá, un poco gastada. Se convida un mate, se convida a pasar, se convida a comer. No es vender y tampoco es regalar. El que convida pone lo que tiene, y el que acepta queda, aunque sea por un rato, del lado de adentro. Turismo es otra palabra. Mide camas, visitantes, gasto. Las dos hacen falta, y no dicen lo mismo.</p>
 <p>Esta web junta <b data-n="todo"></b> lugares del partido, casi todos con su punto en el mapa. Están los que salen en cualquier lista: restaurantes, posadas, estancias. Y están los otros. Un remate de los domingos que no para desde 1963. Un templo tibetano cerca de la autopista. Cuatro pistas de pasto para volar en un partido de veintiséis mil habitantes. Un teatro que terminaron de levantar justo cuando cerraban todos. Los palos de golf del Che. Los hornos de ladrillo de Cucullú.</p>
 <p>Nada de eso se hizo para el que viene de visita. Quizás por eso vale la visita.</p>
+<p><a class="irc" href="#calendario">Elegir el día y ver qué hay</a></p>
 <ul class="puertas"><li><a href="#mapa-tab">Abrir el mapa <b data-n="todo"></b></a></li><li><a href="#comer">Comer <b data-n="comer"></b></a></li><li><a href="#dormir">Dormir <b data-n="dormir"></b></a></li><li><a href="#andar">Andar <b data-n="andar"></b></a></li><li><a href="#fiestas">Fiestas <b data-n="fiesta"></b></a></li><li><a href="#memoria">Memoria <b data-n="memoria"></b></a></li><li><a href="#cultura">Cultura y fe <b data-n="cultura"></b></a></li><li><a href="#oficios">Oficios <b data-n="oficio"></b></a></li><li><a href="#callado">Lo que no se anuncia <b data-n="raro"></b></a></li></ul>
 <h2>El domingo</h2>
 <p>A Azcuénaga llegan cientos de personas cada fin de semana. En 2011 se podía comer en dos lugares; hoy, en siete, más el buffet del club. La estación, que era la puerta del tren, es ahora la puerta de la feria. ¿Qué es lo que se vino a buscar? Me atrevería a decir que no es la comida, o no solamente. Es sentarse a una mesa donde nadie apura.</p>
@@ -61,6 +62,20 @@
 <p>Por eso cada lugar lleva una marca que dice cómo se llega: abierto, con reserva, preguntando antes, desde la vereda. Algunos son casas de familia. Otros piden silencio. Y de unos pocos no sabemos si siguen, y lo decimos. Esta mesa está puesta a medias. Falta que se siente el que sabe más.</p>
 <p class="ir"><a href="#callado">Lo que no se anuncia</a><a href="#vueltas">Cuatro vueltas para hacer</a><a href="#economia">Qué deja el que viene</a></p>
 </div></section>
+<section class="cap" id="calendario" data-tab="calendario" hidden><div class="blk"><h2>Calendario: ¿qué día es el convite?</h2>
+<p>Un martes de invierno y un domingo de enero son dos lugares distintos, aunque la plaza sea la misma. Elegí el día, o los días, y el momento. Abajo queda lo que se puede hacer; en el mapa, dónde.</p>
+<div id="rapidos" role="group" aria-label="Fechas rápidas"></div>
+<div class="anio ui" id="anio" role="group" aria-label="Mes y estación"></div>
+<div class="alma"><div><div class="cb"><h3 id="mesN" aria-live="polite"></h3><div><button type="button" id="mAnt" aria-label="Mes anterior">‹</button><button type="button" id="mSig" aria-label="Mes siguiente">›</button></div></div>
+<div class="sem" aria-hidden="true"><span>lun</span><span>mar</span><span>mié</span><span>jue</span><span>vie</span><span>sáb</span><span>dom</span></div><div class="dias" id="dias" role="group" aria-label="Días del mes"></div><p id="pista" aria-live="polite"></p></div>
+<ul class="agenda" id="agenda" aria-label="Feriados y fiestas del mes"></ul></div>
+<div class="jor" id="jor"><div id="tramo" class="ui" role="group" aria-label="Días elegidos"></div>
+<div class="ti"><div><h3 class="dt" id="diaT" aria-live="polite"></h3><p id="diaS"></p></div><button type="button" id="todoD" data-mo="">Todo el día</button></div>
+<svg id="cielo" viewBox="0 0 800 220" role="img"></svg><div id="momB" role="group" aria-label="Momento del día"></div><p id="clima"></p></div>
+<div class="cf"><div class="filtros" id="calC" role="group" aria-label="Categorías"></div><div class="f2"><select id="calP" class="ui" aria-label="Pueblo"></select><label><input type="checkbox" id="calO">Sacar los que no publican horario</label></div></div>
+<div id="calL"></div><p class="nota" id="ofi" style="margin-top:22px"></p>
+<details class="no"><summary>De dónde salen estos días y horarios</summary><p>El punto lleno marca un día publicado por el lugar, el municipio o la prensa. El medio punto, lo que suele pasar en lugares así. El vacío, que no hay horario publicado o que se arregla antes. Nadie confirmó estos datos por teléfono: el que va a manejar cien kilómetros, que llame.</p><p>Los feriados siguen la Ley 27.399. Los puentes turísticos de 2027 todavía no salieron, y el del 20 de noviembre, que cae sábado, puede moverse. El sol y la luna están calculados para Giles, con minutos de margen. El clima es el promedio de las estaciones Junín y Ezeiza, 2001-2025, y la lluvia es la medida en Giles; está contado en <a href="https://surtecto.github.io/geosuelo-giles/">su geosuelo</a>. Para los próximos quince días, el pronóstico es de Open-Meteo.</p></details>
+<div class="calbar"><div id="salida" hidden></div><div class="cbr"><button type="button" id="bN" aria-live="polite" title="Ir a la lista"></button><button type="button" id="bSal" aria-expanded="false" aria-controls="salida">Mi salida</button><button type="button" id="bMap">Ver <span>en el </span>mapa</button></div></div></div></section>
 <section class="cap" id="comer" data-tab="comer" hidden><div class="blk"><h2>Comer: la mesa trajo gente de vuelta</h2>
 <p>En enero de 2011 la guía municipal anotaba dos lugares para sentarse a comer en Azcuénaga, sin contar el club. Hoy la lista tiene siete, y el buffet. El pueblo tiene 389 habitantes. Quiere decir que hay un lugar para comer cada cincuenta personas, contando a los chicos, y que casi todo el que se sienta vino de otro lado.</p>
 <p>Eso que pasó en Azcuénaga no pasó igual en todas partes. En Villa Ruiz los lugares cambiaron de nombre y siguen siendo más o menos los mismos. En la ciudad se come en los clubes, en las parrillas de la vieja ruta y alrededor de la plaza, y pareciera que los que comen son sobre todo de acá. Son dos mesas distintas: una para el que llega, otra para el que está. ¿Se cruzan alguna vez?</p>
@@ -138,7 +153,7 @@
 </main>
 <aside class="mapa" aria-label="Mapa del partido">
 <div class="lienzo" id="lienzo"><div id="mapa" role="application" aria-label="Mapa de San Andrés de Giles con los lugares"></div>
-<button type="button" class="bcap ui" id="bCapas" aria-expanded="false" aria-controls="panel">Capas y buscador</button>
+<button type="button" class="ui" id="volverC">Volver al calendario</button><button type="button" class="bcap ui" id="bCapas" aria-expanded="false" aria-controls="panel">Capas y buscador</button>
 <div class="panel" id="panel" hidden role="region" aria-label="Capas y buscador"><button type="button" id="pX" aria-label="Cerrar">×</button>
 <h3><label for="q">Buscar un lugar</label></h3><input class="buscar" id="q" type="search" placeholder="almacén, polo, Cucullú…" autocomplete="off" style="width:calc(100% - 44px)"><ul id="res"></ul>
 <div id="lisCapas"></div><button type="button" id="capOrig" style="width:100%;margin-top:12px">Volver a las capas del principio</button></div>
@@ -148,7 +163,7 @@
 </div>
 <script>{const b=document.getElementById('version'),r=document.documentElement,m=matchMedia('(prefers-color-scheme:dark)'),osc=()=>r.dataset.theme?r.dataset.theme==='dark':m.matches,di=()=>{b.lastElementChild.textContent=osc()?'Versión clara':'Versión oscura'};b.onclick=()=>{const t=osc()?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('giles-version',t)}catch{}};m.addEventListener('change',di);new MutationObserver(di).observe(r,{attributes:true,attributeFilter:['data-theme']});addEventListener('storage',e=>{if(e.key==='giles-version'&&(e.newValue==='dark'||e.newValue==='light'))r.dataset.theme=e.newValue});di()}</script>
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 <script src="firma.js" defer></script>
 </body>
 </html>
