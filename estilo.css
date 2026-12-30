@@ -373,3 +373,5 @@ body[data-tab=calendario].mapa-ab{overflow:hidden}body[data-tab=calendario].mapa
 @media (max-width:640px){#salida{margin-left:-58px;max-height:52vh}}
 .cual{container-type:inline-size;max-width:660px}
 .escena,.cuelga,.chapa,.fila,.piso,#momP>div{pointer-events:none}#calendario .pe{pointer-events:auto}
+@container (max-width:460px){.cab3{gap:6px}.cab3 i{width:41%}.cab3 b{font-size:1.3rem}.cab3 small{font-size:.7rem;white-space:nowrap;margin-top:4px}}
+@container (max-width:310px){.cab3 small{display:none}}
