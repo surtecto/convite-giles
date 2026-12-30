@@ -335,3 +335,5 @@ body[data-tab=calendario].mapa-ab{overflow:hidden}body[data-tab=calendario].mapa
 #calL{scroll-margin-top:calc(var(--bh) + 6px)}
 #salida li{line-height:1.3}
 @media (max-width:640px){#salida{margin-left:-58px;max-height:52vh}}
+.cual{container-type:inline-size}.dias button,.sem span{white-space:nowrap;overflow-wrap:normal}
+@container (max-width:540px){.alma{grid-template-columns:minmax(0,1fr)}.agenda{margin-top:14px}}

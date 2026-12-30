@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400..700&family=Saira:wdth,wght@50..125,300..700&family=Saira+Stencil+One&display=swap">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="estilo.css?v=2">
+<link rel="stylesheet" href="estilo.css?v=3">
 <script>try{const t=localStorage.getItem('giles-version');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
 </head>
 <body data-tab="convite">
@@ -66,9 +66,9 @@
 <p>Un martes de invierno y un domingo de enero son dos lugares distintos, aunque la plaza sea la misma. Elegí el día, o los días, y el momento. Abajo queda lo que se puede hacer; en el mapa, dónde.</p>
 <div id="rapidos" role="group" aria-label="Fechas rápidas"></div>
 <div class="anio ui" id="anio" role="group" aria-label="Mes y estación"></div>
-<div class="alma"><div><div class="cb"><h3 id="mesN" aria-live="polite"></h3><div><button type="button" id="mAnt" aria-label="Mes anterior">‹</button><button type="button" id="mSig" aria-label="Mes siguiente">›</button></div></div>
+<div class="cual"><div class="alma"><div><div class="cb"><h3 id="mesN" aria-live="polite"></h3><div><button type="button" id="mAnt" aria-label="Mes anterior">‹</button><button type="button" id="mSig" aria-label="Mes siguiente">›</button></div></div>
 <div class="sem" aria-hidden="true"><span>lun</span><span>mar</span><span>mié</span><span>jue</span><span>vie</span><span>sáb</span><span>dom</span></div><div class="dias" id="dias" role="group" aria-label="Días del mes"></div><p id="pista" aria-live="polite"></p></div>
-<ul class="agenda" id="agenda" aria-label="Feriados y fiestas del mes"></ul></div>
+<ul class="agenda" id="agenda" aria-label="Feriados y fiestas del mes"></ul></div></div>
 <div class="jor" id="jor"><div id="tramo" class="ui" role="group" aria-label="Días elegidos"></div>
 <div class="ti"><div><h3 class="dt" id="diaT" aria-live="polite"></h3><p id="diaS"></p></div><button type="button" id="todoD" data-mo="">Todo el día</button></div>
 <svg id="cielo" viewBox="0 0 800 220" role="img"></svg><div id="momB" role="group" aria-label="Momento del día"></div><p id="clima"></p></div>
