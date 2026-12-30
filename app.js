@@ -47,7 +47,7 @@ function creaMapa(){if(mapa)return;
   const pane=(k,z)=>{const p=mapa.createPane(k);p.style.zIndex=z;p.style.opacity=op(k);return k};
   pane('sat',200);pane('calle',210);let z=400;for(const k in LIN)pane(k,k==='pueblos'?640:z++);for(const k in CAT)pane('k-'+k,600);
   for(const k in CAT)mapa.getPane('k-'+k).style.opacity=op('k-'+k);
-  pane('vuelta',590);
+  pane('vuelta',590);pane('vueltan',660);
   grupos.sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{pane:'sat',maxZoom:19,maxNativeZoom:18,attribution:'Imagen: Esri, Maxar, Earthstar Geographics'});
   grupos.calle=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{pane:'calle',maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
   const li=(k,o)=>({pane:k,interactive:false,color:LIN[k][1],...o});
@@ -93,7 +93,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-ver]');if(
   const v=e.target.closest('[data-vuelta]');if(v)vuelta(v.dataset.vuelta)});
 // ---------- vueltas
 const VUE={domingo:['burgos','feria-az','ct','albatros','tropezon'],barro:['hornos','ladrillero','gallo','mural-az','mariño','croce'],rieles:['est-ru','est-cu','museomalv','est-he','est-es','est-lv','trentren'],almacenes:['demeco','gallo','ct','tejo','dosmayo','alvarez','almespora']};
-function vuelta(k){const it=VUE[k].map(x=>BY[x]);capaV?.remove();capaV=L.layerGroup([L.polyline(it.map(i=>i.ll),{pane:'vuelta',color:'#fff',weight:3,dashArray:'3 8',interactive:false}),...it.map((i,n)=>L.marker(i.ll,{icon:L.divIcon({className:'',html:`<span class="nv">${n+1}</span>`,iconSize:[24,24]}),title:i.n,zIndexOffset:900}).on('click',()=>elige(i.id)))]).addTo(mapa);muestra([]);mapa.closePopup();mapa.fitBounds(L.latLngBounds(it.map(i=>i.ll)),{padding:[40,40]});$('#ley').innerHTML='';$('#lec').textContent='La línea une los lugares en orden. No es el camino.'}
+function vuelta(k){const it=VUE[k].map(x=>BY[x]);capaV?.remove();capaV=L.layerGroup([L.polyline(it.map(i=>i.ll),{pane:'vuelta',color:'#fff',weight:3,dashArray:'3 8',interactive:false}),...it.map((i,n)=>L.marker(i.ll,{pane:'vueltan',icon:L.divIcon({className:'',html:`<span class="nv">${n+1}</span>`,iconSize:[24,24]}),title:i.n,zIndexOffset:900}).on('click',()=>elige(i.id)))]).addTo(mapa);muestra([]);mapa.closePopup();mapa.fitBounds(L.latLngBounds(it.map(i=>i.ll)),{padding:[40,40]});$('#ley').innerHTML='';$('#lec').textContent='La línea une los lugares en orden. No es el camino.'}
 // ---------- pestañas
 function abre(t,empuja=true){t=t==='mapa-tab'?'mapa':t;if(!PEST.some(p=>p[0]===t))t='convite';tab=t;document.body.dataset.tab=t;
   $$('[data-tab]').forEach(s=>{if(s!==document.body)s.hidden=s.dataset.tab!==t});
