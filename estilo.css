@@ -317,6 +317,7 @@ body[data-tab=convite] .sigue{max-width:calc(37em + 40px);margin:0 auto;padding-
 .franja figcaption{padding:0 var(--lat)}.franja.der figcaption{padding-left:0}}
 @media (min-width:1360px){.abre{grid-template-columns:minmax(0,1.15fr) minmax(0,1.3fr) minmax(230px,.62fr)}.abre .puertas{grid-column:auto;grid-template-columns:1fr;margin:0}}
 @media(min-width:1100px) and (max-width:1560px){.tabs a{padding:0 7px}.tabs i{margin:13px 5px}}
+.preg{font-size:clamp(1.45rem,2.4vw,1.9rem);line-height:1.25;color:var(--diazo);margin:1em 0 1.4em;text-wrap:balance}
 /* ---------- calendario ---------- */
 @media (min-width:901px){body[data-tab=calendario] .lamina{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 #calendario .blk{padding-bottom:3vh}#calendario button{font-family:Saira,sans-serif}
