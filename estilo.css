@@ -239,11 +239,11 @@ h1{text-transform:uppercase;letter-spacing:.02em}
 #huePue button{min-height:32px;padding:2px 10px;font-size:.88rem}
 /* ---------- El convite: lo propio sobre la hoja de Geosuelo ---------- */
 :root{--paper:#F6F3EC;--sheet:#FCFAF5;--panel:#ECE7DC;--ink:#2B2320;--ink-2:#685B52;--line:#D3C9BA;--line-2:#E3DCCF;--diazo:#8E3B1F;--carmin:#B3203E;--halo:#FCFAF5;--fondo:#ECE7DC;
---k-comer:#B4431F;--k-dormir:#2F5E9E;--k-andar:#2F7A46;--k-fiesta:#B07A00;--k-memoria:#6B4A8A;--k-cultura:#177E86;--k-oficio:#7A5230;--k-info:#2B2320}
+--k-comer:#B4431F;--k-dormir:#2F5E9E;--k-crear:#A8326E;--k-andar:#2F7A46;--k-fiesta:#B07A00;--k-memoria:#6B4A8A;--k-cultura:#177E86;--k-oficio:#7A5230;--k-info:#2B2320}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#1F1A1A;--sheet:#2A2322;--panel:#171313;--ink:#F4EADF;--ink-2:#C2B2A3;--line:#54463F;--line-2:#3D332F;--diazo:#FFB48C;--carmin:#FF9BB0;--halo:#171313;--fondo:#171313;
---k-comer:#FF9468;--k-dormir:#8FBBF5;--k-andar:#8AD39B;--k-fiesta:#F3C24F;--k-memoria:#CDAEEB;--k-cultura:#72D3D9;--k-oficio:#DDB085;--k-info:#F4EADF}}
+--k-comer:#FF9468;--k-dormir:#8FBBF5;--k-crear:#F59AC4;--k-andar:#8AD39B;--k-fiesta:#F3C24F;--k-memoria:#CDAEEB;--k-cultura:#72D3D9;--k-oficio:#DDB085;--k-info:#F4EADF}}
 :root[data-theme=dark]{--paper:#1F1A1A;--sheet:#2A2322;--panel:#171313;--ink:#F4EADF;--ink-2:#C2B2A3;--line:#54463F;--line-2:#3D332F;--diazo:#FFB48C;--carmin:#FF9BB0;--halo:#171313;--fondo:#171313;
---k-comer:#FF9468;--k-dormir:#8FBBF5;--k-andar:#8AD39B;--k-fiesta:#F3C24F;--k-memoria:#CDAEEB;--k-cultura:#72D3D9;--k-oficio:#DDB085;--k-info:#F4EADF}
+--k-comer:#FF9468;--k-dormir:#8FBBF5;--k-crear:#F59AC4;--k-andar:#8AD39B;--k-fiesta:#F3C24F;--k-memoria:#CDAEEB;--k-cultura:#72D3D9;--k-oficio:#DDB085;--k-info:#F4EADF}
 #mapa{cursor:grab;touch-action:none;background:var(--fondo);font-family:Saira,sans-serif;z-index:0}
 #mapa path{vector-effect:none;fill:none}
 #mapa .leaflet-control-attribution{font:400 10.5px/1.35 Saira,sans-serif;background:color-mix(in srgb,var(--sheet) 85%,transparent);color:var(--ink)}#mapa .leaflet-control-attribution a{color:var(--ink)}
@@ -263,7 +263,7 @@ body[data-tab=convite] .sigue{max-width:calc(37em + 40px);margin:0 auto;padding-
 .mk.v{background:color-mix(in srgb,var(--k) 35%,#FCFAF5);border-color:var(--k);border-style:dashed}.mk.v svg{color:#2B2320}
 .mk.on{outline:4px solid #fff;box-shadow:0 0 0 7px var(--k)}
 .leaflet-div-icon{background:none;border:0}
-.mk{--kc:0}#mapa .mk[data-c=comer]{background:#B4431F}#mapa .mk[data-c=dormir]{background:#2F5E9E}#mapa .mk[data-c=andar]{background:#2F7A46}#mapa .mk[data-c=fiesta]{background:#B07A00}#mapa .mk[data-c=memoria]{background:#6B4A8A}#mapa .mk[data-c=cultura]{background:#177E86}#mapa .mk[data-c=oficio]{background:#7A5230}#mapa .mk[data-c=info]{background:#2B2320}
+.mk{--kc:0}#mapa .mk[data-c=comer]{background:#B4431F}#mapa .mk[data-c=dormir]{background:#2F5E9E}.mk[data-c=crear]{background:#A8326E}#mapa .mk[data-c=andar]{background:#2F7A46}#mapa .mk[data-c=fiesta]{background:#B07A00}#mapa .mk[data-c=memoria]{background:#6B4A8A}#mapa .mk[data-c=cultura]{background:#177E86}#mapa .mk[data-c=oficio]{background:#7A5230}#mapa .mk[data-c=info]{background:#2B2320}
 #mapa .mk.v{background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.42) 0 2px,transparent 2px 5px);border-color:#FCFAF5}
 .pue{font:600 13px/1 Saira,sans-serif;color:#fff;text-shadow:0 0 3px #000,0 0 3px #000,0 0 6px #000;white-space:nowrap;transform:translate(-50%,-190%);display:inline-block}
 .pue.c{font-size:15px}
@@ -316,6 +316,7 @@ body[data-tab=convite] .sigue{max-width:calc(37em + 40px);margin:0 auto;padding-
 .franja figure .rec{overflow:hidden;height:clamp(420px,66vh,720px)}.franja figure img{width:100%;height:100%;object-fit:cover;border:0;display:block}.franja:not(.der) img{transform:scale(1.07);transform-origin:70% 50%}
 .franja figcaption{padding:0 var(--lat)}.franja.der figcaption{padding-left:0}}
 @media (min-width:1360px){.abre{grid-template-columns:minmax(0,1.15fr) minmax(0,1.3fr) minmax(230px,.62fr)}.abre .puertas{grid-column:auto;grid-template-columns:1fr;margin:0}}
+@media(min-width:1100px) and (max-width:1560px){.tabs a{padding:0 7px}.tabs i{margin:13px 5px}}
 /* ---------- calendario ---------- */
 @media (min-width:901px){body[data-tab=calendario] .lamina{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 #calendario .blk{padding-bottom:3vh}#calendario button{font-family:Saira,sans-serif}
