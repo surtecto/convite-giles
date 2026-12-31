@@ -278,7 +278,7 @@ function baja(tipo){let t,n;if(tipo==='csv'){const q=s=>'"'+String(s??'').replac
   else{t=JSON.stringify({type:'FeatureCollection',features:L_.filter(i=>i.ll).map(i=>({type:'Feature',geometry:{type:'Point',coordinates:[i.ll[1],i.ll[0]]},properties:{nombre:i.n,categoria:CAT[i.c][0],tipo:i.s,lugar:i.p,direccion:i.q,telefono:i.t,acceso:ACC[i.acc],ubicacion:PR[i.pr],descripcion:i.d}}))});n='convite-giles.geojson'}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:tipo==='csv'?'text/csv':'application/geo+json'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 $$('[data-baja]').forEach(b=>b.onclick=()=>baja(b.dataset.baja));
-Promise.all(['lugares.json','capas.json'].map(u=>fetch(u+'?v=5').then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([l,c])=>{L_=l;capas=c;l.forEach(i=>BY[i.id]=i);
+Promise.all(['lugares.json','capas.json'].map(u=>fetch(u+'?v=6').then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([l,c])=>{L_=l;capas=c;l.forEach(i=>BY[i.id]=i);
   for(const s in TAB2CAT)if(s!=='fiestas')armaLista(s,TAB2CAT[s]);FIL.fiestas=()=>l.filter(i=>i.c==='fiesta').map(i=>i.id);
   {const el=$('#lis-fiestas'),it=l.filter(i=>i.c==='fiesta');el.innerHTML=`<ul class="li">${it.filter(i=>i.d).map(i=>ficha(i)).join('')}</ul>`}
   {const it=l.filter(i=>i.raro&&i.c!=='fiesta');$('#lis-callado').innerHTML=GRR.map(([t,x,ids])=>`<h3 class="gr">${t}</h3>${x?`<p style="margin-top:.8em">${x}</p>`:''}<ul class="li">${ids.map(k=>BY[k]?ficha(BY[k],false):(console.error('falta',k),'')).join('')}</ul>`).join('')}
