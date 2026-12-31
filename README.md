@@ -18,7 +18,7 @@ local, por ejemplo `python3 -m http.server`.
 ## Agregar o corregir un lugar
 
 En `lugares.json`: `id`, `n` nombre, `c` categoría (comer, dormir, crear, andar, fiesta, memoria, cultura, oficio), `s` tipo, `p` pueblo,
-`ll` [latitud, longitud] o null, `pr` precisión (osm, gm, pat, plan, esq, num, km, apr), `d` texto, `q` dirección, `t` teléfono,
+`ll` [latitud, longitud] o null, `pr` precisión (osm, gm, air, pat, plan, esq, num, km, apr), `d` texto, `q` dirección, `t` teléfono,
 `ig` Instagram, `acc` acceso (abierto, reserva, aviso, exterior, dudoso), `f` fuentes, `raro` 1 si va en «Lo que no se anuncia».
 `cu` dice cuándo se puede ir: `h` momentos por día (0 domingo a 6 sábado, `f` feriado; M mañana, D mediodía, T tarde, N noche), `g` certeza
 (p publicado, c habitual, n sin horario, l de día, r arreglar antes), `e` meses (0 a 11), `s` 1 si es propio de ese día, `t` texto.
